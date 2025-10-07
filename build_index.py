@@ -1,11 +1,11 @@
 import os
 import glob
 import logging
+import chromadb
 from langchain.text_splitter import RecursiveCharacterTextSplitter
 from langchain_community.vectorstores import Chroma
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain.docstore.document import Document
-import chromadb
 
 
 def setup_logger():

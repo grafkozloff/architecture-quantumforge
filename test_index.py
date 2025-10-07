@@ -1,18 +1,16 @@
+import logging
 import chromadb
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_chroma import Chroma
-import logging
 
 
 def setup_logger():
     logger = logging.getLogger('chroma_query')
     logger.setLevel(logging.INFO)
     formatter = logging.Formatter('%(asctime)s - %(levelname)s - %(message)s')
-
     console_handler = logging.StreamHandler()
     console_handler.setLevel(logging.INFO)
     console_handler.setFormatter(formatter)
-
     logger.addHandler(console_handler)
     return logger
 
@@ -124,11 +122,11 @@ class ChromaQueryEngine:
 
         if result_num is not None:
             output.append(f"\n{'='*80}")
-            if score is not None:
-                output.append(f"РЕЗУЛЬТАТ #{result_num} (схожесть: {score:.4f})")
-            else:
-                output.append(f"РЕЗУЛЬТАТ #{result_num}")
-            output.append(f"{'='*80}")
+            # if score is not None:
+            #     output.append(f"РЕЗУЛЬТАТ #{result_num} (схожесть: {score:.4f})")
+            # else:
+            #     output.append(f"РЕЗУЛЬТАТ #{result_num}")
+            # output.append(f"{'='*80}")
         else:
             output.append(f"\n{'='*80}")
 
