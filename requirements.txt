@@ -1,0 +1,11 @@
+langchain
+chromadb
+langchain-huggingface
+langchain-chroma
+transformers
+huggingface_hub
+fastapi
+uvicorn
+pydantic
+python-dotenv
+torch
